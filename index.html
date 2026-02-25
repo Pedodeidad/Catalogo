@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Alejo Room</title>
+
+<style>
+
+body{
+    margin:0;
+    background-color:#050505;
+    background-image:
+    radial-gradient(white 1px,transparent 1px),
+    repeating-linear-gradient(-45deg,rgba(255,255,255,0.04),rgba(255,255,255,0.04) 2px,transparent 2px,transparent 6px);
+    background-size:60px 60px,auto;
+    color:#eaeaea;
+    font-family:"Courier New", monospace;
+}
+img{
+    filter: grayscale(100%);
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+/* TITULOS */
+.title{
+    text-align:center;
+    font-size:40px;
+    letter-spacing:6px;
+    margin:30px 0;
+    text-shadow:1px 1px #ccc;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container{
+    width:1200px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:250px 1fr 250px;
+    gap:20px;
+}
+
+/* CAJAS */
+.box{
+    background:rgba(255,255,255,0.95);
+    border:2px dashed #aaa;
+    padding:15px;
+    transform:rotate(-1deg);
+}
+
+.box:nth-child(even){
+    transform:rotate(1deg);
+}
+
+.box h2{
+    text-align:center;
+    letter-spacing:3px;
+    border-bottom:1px solid #ccc;
+    padding-bottom:5px;
+}
+
+/* CENTRO */
+.center{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* IMAGENES */
+.image-strip{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}
+
+.image-strip img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    filter:grayscale(30%) contrast(105%);
+    border:2px solid #333;
+}
+
+.side-images img{
+    width:100%;
+    margin-bottom:10px;
+    border:2px solid #aaa;
+    filter:grayscale(40%);
+}
+
+/* VINILO */
+.vinilo{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    width:120px;
+    animation:girar 5s linear infinite;
+    z-index:999;
+}
+
+@keyframes girar{
+    from{transform:rotate(0deg);}
+    to{transform:rotate(360deg);}
+}
+
+/* ANUNCIO */
+.anuncio{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:180px;
+    z-index:999;
+}
+
+/* CATALOGO */
+.catalog-container{
+    width:1200px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.manga-box{
+    background:white;
+    border:2px dashed #aaa;
+    padding:15px;
+    transform:rotate(-1deg);
+    transition:0.3s;
+}
+
+.manga-box:nth-child(even){
+    transform:rotate(1deg);
+}
+
+.manga-box:hover{
+    transform:scale(1.05);
+    border:2px solid black;
+}
+
+.manga-box img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border:2px solid #333;
+}
+
+.manga-title{
+    text-align:center;
+    margin-top:10px;
+    letter-spacing:2px;
+}
+
+a{
+    text-decoration:none;
+    color:black;
+}
+</style>
+</head>
+
+<body>
+
+<div class="title">☾ ESTE SOY YO ☽</div>
+
+<div class="container">
+
+<!-- LADO IZQUIERDO -->
+<div>
+<div class="box">
+<h2>ABOUT ME</h2>
+<p>Nombre: Alejo</p>
+<p>Estado: dfsdfdsfadsadsao</p>
+<p>Mexicano</p>
+<p>Orientación: fdsasdaffa</p>
+</div>
+
+<div class="box side-images">
+<h2>:b</h2>
+<img src="img1.jpg">
+<img src="img2.jpg">
+<img src="img3.jpg">
+</div>
+</div>
+
+<!-- CENTRO -->
+<div class="center">
+
+<div class="box">
+<h2>Cosas Que Me Gustan</h2>
+<div class="image-strip">
+<img src="img4.jpg">
+<img src="img5.jpg">
+<img src="img6.jpg">
+<img src="img7.jpg">
+<img src="img8.jpg">
+<img src="img9.jpg">
+</div>
+</div>
+
+<div class="box">
+<h2>Pa Que Soy Bueno</h2>
+<ul>
+<li>mvlrg1</li>
+<li>mvlrg12</li>
+<li>mvlrg1a</li>
+</ul>
+
+<h2>Descripción</h2>
+<p>Hsgasashas</p>
+
+<h2>Oscar</h2>
+<p>sajhsadjhsajkhsadkjhsad</p>
+</div>
+
+<p style="text-align:center; font-style:italic; color:#666;">
+"hsdaggudsadsausaduihdsa"
+</p>
+
+</div>
+
+<!-- LADO DERECHO -->
+<div>
+<div class="box side-images">
+<h2>ME CORE</h2>
+<img src="img10.jpg">
+<img src="img11.jpg">
+<img src="img12.jpg">
+<img src="img18.jpg">
+</div>
+
+<div class="box">
+<h2>(˶˃𐃷˂˶)</h2>
+<p>Felizmente casado.</p>
+<p>Estudio medio día y sobrevivo la otra mitad.</p>
+</div>
+</div>
+
+</div>
+
+<!-- CATALOGO -->
+<div class="title">☾ ALEJO MANGA CATALOG ☽</div>
+
+<div class="catalog-container">
+
+<a href="https://tiendapanini.com.mx/evangelion-collectors-edition-n1" target="_blank">
+<div class="manga-box">
+<img src="manga1.jpg">
+<div class="manga-title">NEON GENESIS EVANGELION N.13</div>
+<p>Asuka se rescatada, pero la unidad 01 toma su lugar como unión del fruto del conocimiento humano y la semilla de vida de los ángeles. Mientras tanto, Rei expresa sus verdaderos deseos, se fusiona con Lilith y va en busca de Shinji. ¡El Tercer Impacto ha comenzado y el destino de la humanidad está en las manos de un atormentado Shinji Ikari!.</p>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/dandadan-pack" target="_blank">
+<div class="manga-box">
+<img src="manga2.jpg">
+<div class="manga-title">EVANGELION COLLECTOR´S EDITION N.1</div>
+<p>Al inicio del nuevo milenio la raza humana sufrió una catástrofe conocida como el Segundo Impacto, la cual aniquiló a la mitad de la población mundial. En 2015, justo cuando la labor de restauración de la humanidad comienza a rendir frutos, aparecen unos seres enormes que provocan total devastación a su paso: los ángeles.</p>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga3.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga4.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga5.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga6.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga7.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga8.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/the-guy-she-was-interested-in-wasnt-a-guy-at-all-n3">
+<div class="manga-box">
+<img src="manga9.jpg">
+<div class="manga-title">The Guy She Was Interested In Wasn't A Guy At All N.3
+</div>
+<p>Impulsada por Aya, Mitsuki al fin comienza a escribir su propia canción. Sin embargo, un video de Mitsuki cantando se hace viral en las redes sociales y termina convirtiéndose en una minicelebridad en la escuela.</p>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga10.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga11.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga12.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga13.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga14.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+<a href="https://tiendapanini.com.mx/ataque-de-los-titanes-guides-one-shot" target="_blank">
+<div class="manga-box">
+<img src="manga15.jpg">
+<div class="manga-title">Ataque de los Titanes</div>
+</div>
+</a>
+
+</div>
+
+<img src="vinilo.png" class="vinilo">
+
+<a href="https://www.instagram.com/alexpiump/" target="_blank">
+<img src="anuncio.png" class="anuncio">
+</a>
+
+</body>
+</html>
